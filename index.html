@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Internet Speed Test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>LuxSpeed — Internet Speed Test</h2>
+  <canvas id="gauge" width="300" height="150"></canvas>
+
+  <button class="btn start" onclick="startTest()">Start Test</button>
+  <button class="btn reset" onclick="resetTest()">Reset</button>
+
+  <div class="info">
+    <div>Download: <span id="download">0.00 Mbps</span></div>
+    <div>Upload: <span id="upload">0.00 Mbps</span></div>
+    <div>Latency: <span id="latency">— ms</span></div>
+    <div>Server: Auto (Public CDN)</div>
+    <div>Time: <span id="time"></span></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
